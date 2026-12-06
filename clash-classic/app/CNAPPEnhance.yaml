@@ -626,6 +626,7 @@ payload:
  - PROCESS-NAME,ScreenShareLauncher.exe
  - PROCESS-NAME,com.ct.client
  - PROCESS-NAME,cn.wps.moffice_eng
+ - PROCESS-NAME,cn.lunkr.android
  - PROCESS-NAME,com.chehejia.oc.m01
  - PROCESS-NAME,com.zhiliaoapp.musically
  - PROCESS-NAME,Thunder
