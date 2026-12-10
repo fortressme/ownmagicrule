@@ -150,6 +150,7 @@ payload:
  - PROCESS-NAME,com.miui.voiceassist
  - PROCESS-NAME,com.xiaomi.mibrain.speech
  - PROCESS-NAME,小米云服务.exe
+ - PROCESS-NAME,com.xiaomi.mis
  - PROCESS-NAME,com.xiaomi.smarthome
  - PROCESS-NAME,com.xiaomi.mi_connect_service
  - PROCESS-NAME,com.milink.service
@@ -163,7 +164,6 @@ payload:
  - PROCESS-NAME,com.xiaomi.micloud.sdk
  - PROCESS-NAME,com.xiaomi.xmsf
  - PROCESS-NAME,com.mi.health
- - PROCESS-NAME,com.xiaomi.mis
  - PROCESS-NAME,com.miui.micloudsync
  - PROCESS-NAME,com.xiaomi.market
  - PROCESS-NAME,com.xiaomi.mipicks
