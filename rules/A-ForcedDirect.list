@@ -249,9 +249,8 @@ PROCESS-NAME,leigod
 PROCESS-NAME,leigod.exe
 IP-CIDR,45.137.180.230/32,no-resolve
 # 其他VPS
-# 喵云CN
-DOMAIN-SUFFIX,aip.acgf.vip
-DOMAIN-SUFFIX,apii.acgf.vip
+## DMIT US
+IP-CIDR,64.83.11.0/24,no-resolve
 
 
 AND,((DOMAIN-SUFFIX,aws-link1.lxyun.xyz),(OR,((DST-PORT,443),(SRC-PORT,443))))
