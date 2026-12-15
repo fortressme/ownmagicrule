@@ -199,8 +199,7 @@ payload:
  - PROCESS-NAME,leigod
  - PROCESS-NAME,leigod.exe
  - IP-CIDR,45.137.180.230/32,no-resolve
- - DOMAIN-SUFFIX,aip.acgf.vip
- - DOMAIN-SUFFIX,apii.acgf.vip
+ - IP-CIDR,64.83.11.0/24,no-resolve
  - AND,((DOMAIN-SUFFIX,aws-link1.lxyun.xyz),(OR,((DST-PORT,443),(SRC-PORT,443))))
  - AND,((DOMAIN-SUFFIX,aws-link13.lxyun.xyz),(OR,((DST-PORT,443),(SRC-PORT,443))))
  - AND,((DOMAIN-SUFFIX,aws-link14.lxyun.xyz),(OR,((DST-PORT,443),(SRC-PORT,443))))
