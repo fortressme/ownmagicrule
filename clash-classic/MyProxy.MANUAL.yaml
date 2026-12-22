@@ -67,7 +67,6 @@ payload:
  - DOMAIN-SUFFIX,editorialmanager.com
  - DOMAIN-SUFFIX,mc.manuscriptcentral.com
  - IP-CIDR,82.39.133.0/24,no-resolve
- - IP-CIDR,46.33.10.0/24,no-resolve
  - IP-CIDR,45.192.248.0/22,no-resolve
  - IP-CIDR,82.153.64.0/22,no-resolve
  - IP-CIDR,178.94.142.0/24,no-resolve
