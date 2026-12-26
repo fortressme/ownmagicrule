@@ -1390,6 +1390,7 @@ payload:
  - AND,((IP-CIDR,52.221.132.218/32,no-resolve),(OR,((DST-PORT,443),(SRC-PORT,443))))
  - AND,((IP-CIDR,52.53.151.33/32,no-resolve),(OR,((DST-PORT,443),(SRC-PORT,443))))
  - AND,((IP-CIDR,52.68.64.244/32,no-resolve),(OR,((DST-PORT,443),(SRC-PORT,443))))
+ - AND,((IP-CIDR,52.69.198.160/32,no-resolve),(OR,((DST-PORT,443),(SRC-PORT,443))))
  - AND,((IP-CIDR,54.168.128.65/32,no-resolve),(OR,((DST-PORT,443),(SRC-PORT,443))))
  - AND,((IP-CIDR,54.250.67.28/32,no-resolve),(OR,((DST-PORT,443),(SRC-PORT,443))))
  - AND,((IP-CIDR,54.250.98.245/32,no-resolve),(OR,((DST-PORT,443),(SRC-PORT,443))))
