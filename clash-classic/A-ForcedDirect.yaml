@@ -1532,7 +1532,6 @@ payload:
  - AND,((IP-CIDR6,2406:da14:17ae:4f00:c592:1b3:e258:1535/128,no-resolve),(OR,((DST-PORT,443),(SRC-PORT,443))))
  - AND,((IP-CIDR6,2406:da14:18c1:5700:8269:2ed6:9c76:45fa/128,no-resolve),(OR,((DST-PORT,443),(SRC-PORT,443))))
  - AND,((IP-CIDR6,2406:da14:1a7d:8f00:3eb7:3b86:14ef:fd8f/128,no-resolve),(OR,((DST-PORT,443),(SRC-PORT,443))))
- - AND,((IP-CIDR6,2406:da14:1aaa:1b00:2709:ccea:c7a3:ef6d/128,no-resolve),(OR,((DST-PORT,443),(SRC-PORT,443))))
  - AND,((IP-CIDR6,2406:da14:1b8b:6700:6a5a:22a8:88b1:4bde/128,no-resolve),(OR,((DST-PORT,443),(SRC-PORT,443))))
  - AND,((IP-CIDR6,2406:da14:1b8b:6701:9bdc:4a0c:4c17:84c3/128,no-resolve),(OR,((DST-PORT,443),(SRC-PORT,443))))
  - AND,((IP-CIDR6,2406:da14:1ba9:4101:521:48bc:fef1:d06/128,no-resolve),(OR,((DST-PORT,443),(SRC-PORT,443))))
